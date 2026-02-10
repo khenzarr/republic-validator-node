@@ -246,6 +246,18 @@ sudo systemctl enable republicd
 sudo systemctl start republicd
 ```
 
+## Komisyonları Withdraw Etmek İçin
+```bash
+republicd tx distribution withdraw-rewards $(republicd keys show $REPUBLIC_WALLET --bech val -a) --commission \
+--chain-id raitestnet_77701-1 \
+--gas-prices 2500000000arai \
+--gas-adjustment 1.5 \
+--gas auto \
+--from $REPUBLIC_WALLET \
+--node tcp://localhost:43657 \
+-y
+```
+
 ## Jailed olursanız Unjail için 
 
 ```bash
